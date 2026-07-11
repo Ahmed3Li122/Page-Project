@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Start Vars */
+:root {
+  --main-color: #1591DC;
+  --hover-dark-color: #2C5EAD;
+  --light-blue: #C4E2F5;
+  --dark-grey: #333;
+  --white-color: white;
+  --padding: 60px;
+  --transtion: 0.3s;
+}
+/* End Vars */
+/* Reset Elements Values */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  line-height: 1;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Poppins" , sans-serif;
+}
+.container {
+  max-width: 1230px;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin: auto;
+}
+.main-title {
+  text-align: center;
+  color: var(--dark-grey);
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+/* Start Header */
+.header {
+  background-color: var(--white-color);
+  padding-top: 15px;
+  padding-bottom: 15px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  box-shadow: 0 0 10px rgba(0 0 0 / 20%);
+  z-index: 999;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .container .logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.header .container .logo i {
+  font-size: 35px;
+  color: var(--main-color);
+}
+.header .container .logo span {
+  color: var(--dark-grey);
+  font-size: 20px;
+  font-weight: 700;
+}
+.header .container .nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.header .container .nav-bar a {
+  color: var(--dark-grey);
+  transition: var(--transtion);
+  font-weight: 600;
+}
+.header .container .nav-bar a:hover {
+  color: var(--hover-dark-color);
+}
+/* End Header */
+/* Start Hero Section */
+.hero {
+  background-image: url("./Images/bg.jfif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  background-color: black;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  opacity: 50%;
+}
+.hero .container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+.hero .container .text {
+  max-width: 650px;
+  margin-left: 20px;
+}
+.hero .container .text h1 {
+  color: var(--white-color);
+  max-width: 500px;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.hero .container .text .description {
+  color: var(--white-color);
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+.hero .container .text .btns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero .container .text .btns button {
+  padding: 15px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+.hero .container .text .btns .main-btn {
+  background-color: var(--main-color);
+  transition: var(--transtion);
+}
+.hero .container .text .btns .main-btn:hover {
+  background-color: var(--hover-dark-color);
+}
+.hero .container .text .btns .sec-btn {
+  background-color: transparent;
+  border: 1px solid var(--white-color);
+  transition: var(--transtion);
+}
+.hero .container .text .btns .sec-btn:hover {
+  background-color: var(--dark-grey);
+}
+/* End Hero Section */
+/* Start Services */
+.services .container {
+  padding-top: var(--padding);
+  padding-bottom: var(--padding);
+}
+.services .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 30px;
+}
+.services .cards .card {
+  text-align: center;
+  border: 1px solid rgba(0 0 0 / 20%);
+  padding: 30px;
+  background-color: var(--white-color);
+  box-shadow: 0 0 10px rgba(0 0 0 / 10%);
+  border-radius: 10px;
+}
+.services .cards .card .icon {
+  background-color: var(--main-color);
+  color: var(--white-color);
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 15px;
+  font-size: 25px;
+  border-radius: 10px;
+}
+.services .cards .card h3 {
+  color: var(--dark-grey);
+  margin-bottom: 15px;
+}
+.services .cards .card p {
+  color: #444;
+  line-height: 1.3;
+}
+/* End Services */
+/* Start Features */
+.features {
+  background-color: #E8EDF2;
+  padding-top: var(--padding);
+  padding-bottom: var(--padding);
+}
+.features .features-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 30px;
+}
+.features .features-box .feature {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.features .features-box .feature span {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--hover-dark-color);
+}
+.features .features-box .feature .feature-info .feat-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.features .features-box .feature .feature-info p {
+  font-size: 14px;
+  color: #999;
+  line-height: 1.3;
+}
+/* End Features */
+/* Start Contact */
+.contact {
+  padding-top: var(--padding);
+  padding-bottom: var(--padding);
+}
+.contact .form {
+  width: 450px;
+  padding: 20px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0 0 0 / 20%);
+}
+.contact .form input {
+  width: 100%;
+  margin-bottom: 20px;
+  outline: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+.contact .form .or {
+  text-align: center;
+  position: relative;
+  margin-bottom: 15px;
+}
+.contact .form .or::before {
+  content: "";
+  position: absolute;
+  background-color: var(--dark-grey);
+  height: 2px;
+  width: 180px;
+  left: 0;
+  top: 50%;
+  margin-top: -1px;
+}
+.contact .form .or::after {
+  content: "";
+  position: absolute;
+  background-color: var(--dark-grey);
+  height: 2px;
+  width: 180px;
+  right: 0;
+  top: 50%;
+  margin-top: -1px;
+}
+.contact .form .face-link {
+  display: block;
+  background-color: var(--main-color);
+  color: var(--white-color);
+  padding: 10px;
+  text-align: center;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+.contact .form button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #000;
+  color: var(--white-color);
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+}
+/* End Contact */
+/* Start Footer */
+.footer {
+  padding: 20px;
+  background-color: #111;
+  color: var(--white-color);
+  text-align: center;
+}
+/* End Footer */
